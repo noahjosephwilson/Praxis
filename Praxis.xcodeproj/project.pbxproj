@@ -6,6 +6,17 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		3EC0211D2E4FD33A00334B6C /* FirebaseAI in Frameworks */ = {isa = PBXBuildFile; productRef = 3EC0211C2E4FD33A00334B6C /* FirebaseAI */; };
+		3EC0211F2E4FD33A00334B6C /* FirebaseAnalytics in Frameworks */ = {isa = PBXBuildFile; productRef = 3EC0211E2E4FD33A00334B6C /* FirebaseAnalytics */; };
+		3EC021212E4FD33A00334B6C /* FirebaseAnalyticsCore in Frameworks */ = {isa = PBXBuildFile; productRef = 3EC021202E4FD33A00334B6C /* FirebaseAnalyticsCore */; };
+		3EC021232E4FD33A00334B6C /* FirebaseAnalyticsIdentitySupport in Frameworks */ = {isa = PBXBuildFile; productRef = 3EC021222E4FD33A00334B6C /* FirebaseAnalyticsIdentitySupport */; };
+		3EC021252E4FD33A00334B6C /* FirebaseAppCheck in Frameworks */ = {isa = PBXBuildFile; productRef = 3EC021242E4FD33A00334B6C /* FirebaseAppCheck */; };
+		3EC021272E4FD34B00334B6C /* GoogleSignIn in Frameworks */ = {isa = PBXBuildFile; productRef = 3EC021262E4FD34B00334B6C /* GoogleSignIn */; };
+		3EC021292E4FD34B00334B6C /* GoogleSignInSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 3EC021282E4FD34B00334B6C /* GoogleSignInSwift */; };
+		3EC0212B2E4FD3E700334B6C /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 3EC0212A2E4FD3E700334B6C /* FirebaseAuth */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		3EC020C42E4EDEEA00334B6C /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -52,6 +63,14 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				3EC021232E4FD33A00334B6C /* FirebaseAnalyticsIdentitySupport in Frameworks */,
+				3EC0211F2E4FD33A00334B6C /* FirebaseAnalytics in Frameworks */,
+				3EC021292E4FD34B00334B6C /* GoogleSignInSwift in Frameworks */,
+				3EC021212E4FD33A00334B6C /* FirebaseAnalyticsCore in Frameworks */,
+				3EC021252E4FD33A00334B6C /* FirebaseAppCheck in Frameworks */,
+				3EC0211D2E4FD33A00334B6C /* FirebaseAI in Frameworks */,
+				3EC021272E4FD34B00334B6C /* GoogleSignIn in Frameworks */,
+				3EC0212B2E4FD3E700334B6C /* FirebaseAuth in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -112,6 +131,14 @@
 			);
 			name = Praxis;
 			packageProductDependencies = (
+				3EC0211C2E4FD33A00334B6C /* FirebaseAI */,
+				3EC0211E2E4FD33A00334B6C /* FirebaseAnalytics */,
+				3EC021202E4FD33A00334B6C /* FirebaseAnalyticsCore */,
+				3EC021222E4FD33A00334B6C /* FirebaseAnalyticsIdentitySupport */,
+				3EC021242E4FD33A00334B6C /* FirebaseAppCheck */,
+				3EC021262E4FD34B00334B6C /* GoogleSignIn */,
+				3EC021282E4FD34B00334B6C /* GoogleSignInSwift */,
+				3EC0212A2E4FD3E700334B6C /* FirebaseAuth */,
 			);
 			productName = Praxis;
 			productReference = 3EC020B62E4EDEE800334B6C /* Praxis.app */;
@@ -195,6 +222,10 @@
 			);
 			mainGroup = 3EC020AD2E4EDEE800334B6C;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				3EC0211A2E4FD1A000334B6C /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+				3EC0211B2E4FD31100334B6C /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 3EC020B72E4EDEE800334B6C /* Products */;
 			projectDirPath = "";
@@ -558,6 +589,68 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		3EC0211A2E4FD1A000334B6C /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.1.0;
+			};
+		};
+		3EC0211B2E4FD31100334B6C /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/google/GoogleSignIn-iOS";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 9.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		3EC0211C2E4FD33A00334B6C /* FirebaseAI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3EC0211A2E4FD1A000334B6C /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAI;
+		};
+		3EC0211E2E4FD33A00334B6C /* FirebaseAnalytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3EC0211A2E4FD1A000334B6C /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalytics;
+		};
+		3EC021202E4FD33A00334B6C /* FirebaseAnalyticsCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3EC0211A2E4FD1A000334B6C /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalyticsCore;
+		};
+		3EC021222E4FD33A00334B6C /* FirebaseAnalyticsIdentitySupport */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3EC0211A2E4FD1A000334B6C /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalyticsIdentitySupport;
+		};
+		3EC021242E4FD33A00334B6C /* FirebaseAppCheck */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3EC0211A2E4FD1A000334B6C /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAppCheck;
+		};
+		3EC021262E4FD34B00334B6C /* GoogleSignIn */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3EC0211B2E4FD31100334B6C /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignIn;
+		};
+		3EC021282E4FD34B00334B6C /* GoogleSignInSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3EC0211B2E4FD31100334B6C /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignInSwift;
+		};
+		3EC0212A2E4FD3E700334B6C /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 3EC0211A2E4FD1A000334B6C /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 3EC020AE2E4EDEE800334B6C /* Project object */;
 }
